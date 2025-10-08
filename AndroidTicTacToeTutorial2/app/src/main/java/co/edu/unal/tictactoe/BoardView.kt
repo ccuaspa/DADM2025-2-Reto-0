@@ -34,6 +34,10 @@ class BoardView @JvmOverloads constructor(
     fun getBoardCellHeight(): Int {
         return height / 3
     }
+    override fun performClick(): Boolean {
+        super.performClick()
+        return true
+    }
 
 
     override fun onDraw(canvas: Canvas) {

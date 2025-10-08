@@ -84,6 +84,7 @@ class LobbyActivity : AppCompatActivity() {
         val userId = auth.currentUser?.uid ?: return
 
         val gameId = database.push().key ?: return
+        // Dentro de createNewGame()
         val newGame = Game(
             gameId = gameId,
             player1Id = userId,

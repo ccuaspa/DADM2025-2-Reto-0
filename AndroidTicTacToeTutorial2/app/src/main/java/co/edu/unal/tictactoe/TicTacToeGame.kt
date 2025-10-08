@@ -103,6 +103,9 @@ class TicTacToeGame {
         }
         return -1
     }
+    fun setBoardState(board: CharArray) {
+        mBoard = board.clone()
+    }
 
     /** Verifica quién ha ganado. [cite: 71, 73] */
     fun checkForWinner(): Int {

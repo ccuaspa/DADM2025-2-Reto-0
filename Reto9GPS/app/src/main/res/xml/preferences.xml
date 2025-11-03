@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <EditTextPreference
+        app:key="radius_preference_key"
+        app:title="Radio de Búsqueda (km)"
+        app:summary="Define el radio en kilómetros para buscar puntos de interés"
+        app:defaultValue="5"
+        app:useSimpleSummaryProvider="true"
+        app:dialogMessage="Ingresa el radio en kilómetros (ej. 5)"
+        app:iconSpaceReserved="false"/>
+
+</PreferenceScreen>

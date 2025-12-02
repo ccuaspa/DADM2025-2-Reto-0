@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "139974294",
+    "project_id": "auth-85c74",
+    "storage_bucket": "auth-85c74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139974294:android:406733df5c02e7f9cad4b7",
+        "android_client_info": {
+          "package_name": "co.edu.unal.reto12auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "139974294-fif5brotvn4rm28jt9ki1470j28obdce.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "co.edu.unal.reto12auth",
+            "certificate_hash": "e38a92f09da4973034b965651cb8534299f8eca1"
+          }
+        },
+        {
+          "client_id": "139974294-jhjg6urpotnfd34spursuvnhr86gsphf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDWsNMec-LBxbULfl_JZXeevcymEG-8QbI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "139974294-jhjg6urpotnfd34spursuvnhr86gsphf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
